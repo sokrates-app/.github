@@ -1,6 +1,6 @@
 ## Sokrates AI
 
-<img src="images/rounds.jpg" alt="A desk at night: a laptop on a video interview, five sticky notes for interview rounds, four of them ticked" width="360" align="right">
+<img src="images/sokrates-banner.png" alt="Sokrates: live answers for interviews and work meetings" width="100%">
 
 Sokrates is an AI interview copilot for Mac and Windows. It listens to the call, transcribes both sides live and shows a short answer you can read at a glance. The desktop app's window is hidden from screen sharing.
 
@@ -8,6 +8,10 @@ Sokrates is an AI interview copilot for Mac and Windows. It listens to the call,
 - **Practice:** a mock interviewer that scores each answer
 - **Meetings:** key points and a recap, with no bot joining the call
 - **Coding rounds:** take a Screenshot of the problem and get a solution with the reasoning
+
+<img src="images/live-answer.png" alt="The Sokrates window during an interview, showing a live answer" width="100%">
+
+<img src="images/coding-screenshot.gif" alt="A Screenshot of a coding problem turned into a solution with the reasoning" width="100%">
 
 There is also a browser version for a phone or a second screen. It shows up if you share that screen; only the desktop app is hidden.
 
